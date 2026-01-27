@@ -1,0 +1,100 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Education{% endblock %}
+
+{% block stylesheets %}
+{{ parent() }}
+<style>
+    .education-page {
+        max-width: 1000px;
+        margin: 60px auto;
+        padding: 0 30px;
+    }
+
+    .education-title {
+        font-size: 42px;
+        margin-bottom: 50px;
+        border-bottom: 3px solid black;
+        padding-bottom: 15px;
+    }
+
+    .education-section {
+        margin-bottom: 45px;
+        padding: 25px;
+        background: #fdf6e8;
+        border: 2px solid black;
+    }
+
+    .education-section h2 {
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+
+    .education-section p {
+        line-height: 1.7;
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+
+</style>
+{% endblock %}
+
+{% block body %}
+<section class="education-page">
+
+    <h1 class="education-title">Education & Heritage</h1>
+
+    <div class="education-section">
+        <h2>The Birth of Rubber Duck Corporation</h2>
+        <p>
+            Founded in the early 1950s, <strong>Rubber Duck Corporation</strong> began as a small family-owned workshop
+            dedicated to creating durable and joyful bath toys. What started as a simple idea — making bath time more
+            fun for children — quickly evolved into a global vision.
+        </p>
+        <p>
+            By the 1970s, the corporation expanded internationally, embracing innovation, safety standards, and
+            artistic craftsmanship. Today, Rubber Duck Corporation operates across multiple continents, combining
+            tradition with modern design.
+        </p>
+    </div>
+
+    <div class="education-section">
+        <h2>The History of Rubber Ducks</h2>
+        <p>
+            Rubber ducks first appeared in the late 19th century alongside the invention of vulcanized rubber.
+            Initially rigid and heavy, early rubber ducks were far from the floating icons we know today.
+        </p>
+        <p>
+            It wasn’t until the mid-20th century that floating rubber ducks became popular worldwide, symbolizing
+            comfort, childhood, and simple happiness. Over time, they transformed into cultural icons featured in
+            art, entertainment, and even scientific experiments.
+        </p>
+    </div>
+
+    <div class="education-section">
+        <h2>From Toy to Cultural Symbol</h2>
+        <p>
+            Rubber ducks are no longer just toys. They represent nostalgia, humor, and creativity. From themed
+            collectors’ editions to charity events and exhibitions, rubber ducks have earned a unique place in
+            popular culture.
+        </p>
+        <p>
+            Rubber Duck Corporation embraced this evolution by producing limited editions, artistic collaborations,
+            and eco-conscious designs — proving that even the simplest object can carry meaning.
+        </p>
+    </div>
+
+    <div class="education-section">
+        <h2>Our Mission Today</h2>
+        <p>
+            Today, Rubber Duck Corporation focuses on sustainability, ethical production, and innovation. We educate
+            future generations on responsible manufacturing while continuing to bring joy through timeless design.
+        </p>
+        <p>
+            Our mission is simple: <strong>to combine fun, history, and responsibility into every rubber duck we create.</strong>
+        </p>
+    </div>
+
+</section>
+{% endblock %}
+

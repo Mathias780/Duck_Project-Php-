@@ -1,0 +1,93 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Profile{% endblock %}
+
+{% block stylesheets %}
+    {{ parent() }}
+
+    <style>
+    /* PAGE LAYOUT */
+    .profile-page {
+        padding: 40px;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .page-title {
+        margin-bottom: 30px;
+        font-size: 36px;
+    }
+
+    /* GRID */
+    .products-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 25px;
+    }
+
+    /* CARD */
+    .product-card {
+        background: #fdf6e8;
+        border: 2px solid #000;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .product-card:hover {
+        cursor: pointer;
+        transform: translateY(-5px);
+        box-shadow: 6px 6px 0 #000;
+    }
+
+    /* CONTENT */
+    .product-title {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .product-description {
+        font-size: 14px;
+        line-height: 1.5;
+        flex-grow: 1;
+    }
+
+    /* FOOTER */
+    .product-footer {
+        margin-top: 15px;
+        text-align: right;
+    }
+
+    .product-price {
+        font-weight: bold;
+        font-size: 18px;
+    }
+    </style>
+{% endblock %}
+
+
+{% block body %}
+<div class="profile-page">
+    <h1 class="page-title">My Products</h1>
+
+    <div class="products-grid">
+        {% for product in products %}
+            <div class="product-card">
+                <h2 class="product-title">{{ product.name }}</h2>
+
+                <p class="product-description">
+                    {{ product.description }}
+                </p>
+
+                <div class="product-footer">
+                    <span class="product-price">
+                        €{{ product.estimatedvalue }}
+                    </span>
+                </div>
+            </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

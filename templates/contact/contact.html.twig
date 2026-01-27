@@ -1,0 +1,58 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Contact{% endblock %}
+
+{% block stylesheets %}
+{{ parent() }}
+<style>
+.contact-page {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 40px;
+    background: #fdf6e8;
+    border: 2px solid #000;
+}
+
+.contact-page h1 {
+    margin-bottom: 30px;
+}
+
+.contact-page input,
+.contact-page textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #000;
+}
+
+.contact-page button {
+    background: #000;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+}
+
+.flash-success {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 2px solid #000;
+    background: #e6ffe6;
+}
+</style>
+{% endblock %}
+
+{% block body %}
+<div class="contact-page">
+    <h1>Contact Us</h1>
+
+    {% for msg in app.flashes('success') %}
+        <div class="flash-success">{{ msg }}</div>
+    {% endfor %}
+
+    {{ form_start(form) }}
+        {{ form_widget(form) }}
+        <button type="submit">Send</button>
+    {{ form_end(form) }}
+</div>
+{% endblock %}

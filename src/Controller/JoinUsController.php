@@ -8,10 +8,10 @@ use Symfony\Component\Routing\Attribute\Route;
 
 final class JoinUsController extends AbstractController
 {
-    #[Route('/join/us', name: 'app_join_us')]
+    #[Route('/join', name: 'app_join')]
     public function index(): Response
     {
-        return $this->render('join_us/index.html.twig', [
+        return $this->render('join_us/join_us.html.twig', [
             'controller_name' => 'JoinUsController',
         ]);
     }

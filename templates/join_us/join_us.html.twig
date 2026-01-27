@@ -1,20 +1,172 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Hello JoinUsController!{% endblock %}
-
-{% block body %}
+{% block title %}Join Us{% endblock %}
+{% block stylesheets %}
+{{ parent() }}
 <style>
-    .example-wrapper { margin: 1em auto; max-width: 800px; width: 95%; font: 18px/1.5 sans-serif; }
-    .example-wrapper code { background: #F5F5F5; padding: 2px 6px; }
+
+.page {
+    max-width: 1400px;
+    margin: auto;
+    background: #fdf6e8;
+}
+
+
+.intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-top: 2px solid #000;
+}
+
+
+.box {
+    padding: 50px;
+    border-right: 2px solid #000;
+    min-height: 280px;
+}
+
+.box:last-child {
+    border-right: none;
+}
+
+
+.box h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+
+.box p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+
+.box ul {
+    padding-left: 18px;
+}
+
+.box ul li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+
+.intro .box[style*="grid-column"] {
+    border-right: none;
+}
+
+
+@media (max-width: 900px) {
+    .intro {
+        grid-template-columns: 1fr;
+    }
+
+    .box {
+        border-right: none;
+        border-bottom: 2px solid #000;
+    }
+
+    .box:last-child {
+        border-bottom: none;
+    }
+}
 </style>
+{% endblock %}
+{% block body %}
 
-<div class="example-wrapper">
-    <h1>Hello {{ controller_name }}! ✅</h1>
 
-    This friendly message is coming from:
-    <ul>
-        <li>Your controller at <code>C:/Users/james/Downloads/Canard_Project/canard_project/src/Controller/JoinUsController.php</code></li>
-        <li>Your template at <code>C:/Users/james/Downloads/Canard_Project/canard_project/templates/join_us/index.html.twig</code></li>
-    </ul>
+<div class="page">
+    <section class="intro">
+        <div class="box">
+            <h2>Join Rubber Duck Corporation</h2>
+            <p>
+                At Rubber Duck Corporation, we don’t just make toys —
+                we create collectible icons loved worldwide.
+            </p>
+            <p>
+                From design to production, from logistics to global sales,
+                our teams work together to deliver quality, creativity,
+                and joy in every duck.
+            </p>
+        </div>
+
+        <div class="box">
+            <h2>Worldwide Company</h2>
+            <p>
+                With offices and partners across Europe, North America,
+                and Asia, we operate at an international scale while
+                keeping craftsmanship at the heart of everything we do.
+            </p>
+        </div>
+    </section>
+
+    
+    <section class="intro">
+        <div class="box">
+            <h2>What We Do</h2>
+            <ul>
+                <li>Design premium rubber duck collectibles</li>
+                <li>Manufacture high-quality, hand-finished products</li>
+                <li>Distribute worldwide to stores and collectors</li>
+                <li>Collaborate with artists, brands, and licenses</li>
+            </ul>
+        </div>
+
+        <div class="box">
+            <h2>Our Teams</h2>
+            <ul>
+                <li>Product Design & Art Direction</li>
+                <li>Manufacturing & Quality Control</li>
+                <li>Marketing & Brand Strategy</li>
+                <li>Sales & International Logistics</li>
+                <li>IT & Digital Platforms</li>
+            </ul>
+        </div>
+    </section>
+
+    
+    <section class="intro">
+        <div class="box">
+            <h2>Our Values</h2>
+            <p>
+                We believe in quality over quantity, creativity over trends,
+                and responsibility over shortcuts.
+            </p>
+            <p>
+                Sustainability, respect for craftsmanship, and long-term
+                thinking guide every decision we make.
+            </p>
+        </div>
+
+        <div class="box">
+            <h2>Who We're Looking For</h2>
+            <p>
+                Passionate people who care about detail, teamwork,
+                and building products they can be proud of.
+            </p>
+            <p>
+                Whether you are an artist, engineer, marketer, or developer,
+                there is a place for you here.
+            </p>
+        </div>
+    </section>
+
+    <section class="intro">
+        <div class="box" style="grid-column: 1 / -1; text-align: center;">
+            <h2>Ready to Join Us?</h2>
+            <p>
+                Send us your application and become part of a company
+                that turns simple ideas into worldwide icons.
+            </p>
+            <p>
+                <strong>careers@rubberduckcorp.com</strong>
+            </p>
+        </div>
+    </section>
+
 </div>
 {% endblock %}
+
